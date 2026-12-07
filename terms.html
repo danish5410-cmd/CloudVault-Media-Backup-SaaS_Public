@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms and Conditions of Service (EULA) | CloudVault Media Backup SaaS</title>
+  <meta name="description" content="Official End User License Agreement and Terms of Service for CloudVault Media Backup SaaS. Fully compliant with India IT Act 2000 (Section 79 Safe Harbor), DPDPA 2023, Consumer Protection Act 2019, and Google Play Store Policies.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://danish5410-cmd.github.io/CloudVault-Media-Backup-SaaS/terms.html">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #eff6ff;
+      --text-main: #0f172a;
+      --text-muted: #334155;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #cbd5e1;
+      --success: #15803d;
+      --success-bg: #ecfdf5;
+      --warning: #b45309;
+      --warning-bg: #fffbeb;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-family);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Navigation Header */
+    .header-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .header-content {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand-badge {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border: 1px solid #bfdbfe;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-link {
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+    }
+    .nav-link:hover {
+      background: var(--bg-page);
+      color: var(--primary);
+    }
+    .nav-link.active {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-weight: 600;
+      border: 1px solid #bfdbfe;
+    }
+    .btn-delete {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+    .btn-delete:hover {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    /* Hero Banner */
+    .hero-banner {
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg-page) 100%);
+      border-bottom: 1px solid var(--border-color);
+      padding: 44px 20px 36px 20px;
+      text-align: center;
+    }
+    .hero-container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+    }
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 760px;
+      margin: 0 auto 18px auto;
+    }
+    .meta-tags {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .meta-tag {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    /* Main Layout */
+    .main-container {
+      max-width: 1040px;
+      margin: 32px auto 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* Table of Contents Sticky Sidebar */
+    .toc-sidebar {
+      position: sticky;
+      top: 80px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+    .toc-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .toc-list a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      transition: all 0.15s ease;
+    }
+    .toc-list a:hover {
+      color: var(--primary-dark);
+      background: var(--primary-light);
+    }
+
+    /* Article Content Area */
+    .article-body {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+
+    .legal-section {
+      margin-bottom: 38px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .legal-section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 22px 0 10px 0;
+    }
+    p {
+      margin-bottom: 14px;
+      color: var(--text-muted);
+      text-align: justify;
+    }
+    ul, ol {
+      margin: 12px 0 16px 24px;
+      color: var(--text-muted);
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    strong {
+      color: var(--text-main);
+    }
+
+    /* Highlight Callout Boxes */
+    .callout {
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 18px 0;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .callout-info {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      color: #1e3a8a;
+    }
+    .callout-success {
+      background: var(--success-bg);
+      border-left: 4px solid var(--success);
+      color: #065f46;
+    }
+    .callout-warning {
+      background: var(--warning-bg);
+      border-left: 4px solid var(--warning);
+      color: #92400e;
+    }
+    .callout-shield {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #475569;
+      color: #1e293b;
+    }
+    .callout-danger {
+      background: var(--danger-bg);
+      border-left: 4px solid var(--danger);
+      color: #991b1b;
+    }
+
+    /* Structured Tables */
+    .data-table-container {
+      overflow-x: auto;
+      margin: 18px 0;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+    th {
+      background: #f8fafc;
+      padding: 12px 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      border-bottom: 1px solid var(--border-color);
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    tr:nth-child(even) td {
+      background: #fafbfc;
+    }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border-color);
+      padding: 28px 20px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 860px) {
+      .main-container {
+        grid-template-columns: 1fr;
+      }
+      .toc-sidebar {
+        display: none;
+      }
+      .article-body {
+        padding: 24px 18px;
+      }
+      .hero-title {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Global Navigation Bar -->
+  <header class="header-bar">
+    <div class="header-content">
+      <a href="index.html" class="brand-logo">
+        <span>☁️ CloudVault</span>
+        <span class="brand-badge">SaaS Legal</span>
+      </a>
+      <nav class="nav-links">
+        <a href="privacy.html" class="nav-link">📜 Privacy Policy</a>
+        <a href="terms.html" class="nav-link active">⚖️ Terms &amp; Conditions</a>
+        <a href="legal.html" class="nav-link">🛡️ Legal Hub</a>
+        <a href="legal.html#deletion" class="nav-link btn-delete">🗑️ Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <div class="hero-container">
+      <h1 class="hero-title">Terms &amp; Conditions of Service (EULA)</h1>
+      <p class="hero-subtitle">
+        Official End User License Agreement, Intermediary Safe Harbor Declaration under Section 79 of the Information Technology Act, 2000, Liability Limitations, and Prepaid FinOps Terms.
+      </p>
+      <div class="meta-tags">
+        <span class="meta-tag">🏛️ Governing Law: Republic of India</span>
+        <span class="meta-tag">📅 Effective Date: November 7, 2026</span>
+        <span class="meta-tag">⚖️ Exclusive Seat: Indore, Madhya Pradesh</span>
+        <span class="meta-tag">🛡️ IT Act 2000 Section 79 Safe Harbor Active</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Container -->
+  <div class="main-container">
+    
+    <!-- Sticky Table of Contents -->
+    <aside class="toc-sidebar">
+      <div class="toc-title">Table of Contents</div>
+      <ul class="toc-list">
+        <li><a href="#section-1">1. Contractual Formation &amp; Acceptance</a></li>
+        <li><a href="#section-2">2. Intermediary Safe Harbor (§79)</a></li>
+        <li><a href="#section-3">3. Acceptable Use &amp; Prohibitions</a></li>
+        <li><a href="#section-4">4. Absolute User Indemnification</a></li>
+        <li><a href="#section-5">5. Unlimited Storage &amp; Prepaid Wallet</a></li>
+        <li><a href="#section-6">6. SIM Data Saver &amp; Carrier Disclaimers</a></li>
+        <li><a href="#section-7">7. "AS IS" Warranty Exclusion</a></li>
+        <li><a href="#section-8">8. Strict ₹500 Liability Cap</a></li>
+        <li><a href="#section-9">9. Cyber Incident &amp; Hack Safe Harbor</a></li>
+        <li><a href="#section-10">10. Account Inactivity &amp; Purge</a></li>
+        <li><a href="#section-11">11. Binding Arbitration &amp; Jurisdiction</a></li>
+        <li><a href="#section-12">12. Unilateral Amendments</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Legal Article -->
+    <main class="article-body">
+
+      <!-- SECTION 1 -->
+      <section id="section-1" class="legal-section">
+        <h2>1. Contractual Formation &amp; Acceptance of Terms</h2>
+        <p>
+          This document is an electronic contract generated under the provisions of the <strong>Information Technology Act, 2000</strong> and the <strong>Indian Contract Act, 1872</strong>. This electronic record is generated by a computer system and does not require any physical or digital signatures.
+        </p>
+        <p>
+          This Agreement is entered into between you (hereinafter referred to as the <strong>"User"</strong>, <strong>"You"</strong>, or <strong>"Tenant"</strong>) and <strong>CloudVault Media Backup SaaS</strong>, an enterprise technology entity operated as a proprietorship by <strong>Danish Khan</strong> (hereinafter referred to as the <strong>"Company"</strong>, <strong>"We"</strong>, <strong>"Us"</strong>, or <strong>"Licensor"</strong>), with its principal administrative base in Indore, Madhya Pradesh, Republic of India.
+        </p>
+        <p>
+          BY DOWNLOADING, INSTALLING, REGISTERING VIA OTP, OR TRANSMITTING MEDIA TO THE CLOUDVAULT SERVICE, YOU UNCONDITIONALLY AGREE TO BE BOUND BY ALL TERMS, CONDITIONS, INDEMNITIES, AND LIABILITY LIMITATIONS STIPULATED HEREIN. IF YOU DO NOT AGREE, YOU MUST IMMEDIATELY DELETE THE APPLICATION AND PURGE YOUR ACCOUNT.
+        </p>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="section-2" class="legal-section">
+        <h2>2. Intermediary Classification &amp; Statutory Safe Harbor (IT Act Section 79)</h2>
+        <div class="callout callout-shield">
+          <strong>Statutory Intermediary Safe Harbor:</strong> CloudVault operates strictly as an <strong>"Intermediary"</strong> as defined under <strong>Section 2(1)(w)</strong> of the Information Technology Act, 2000. In accordance with <strong>Section 79</strong> of the IT Act and the <em>Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021</em>, the Company is an automated, passive, zero-knowledge technical conduit.
+        </div>
+        <p>The User expressly acknowledges and agrees that:</p>
+        <ul>
+          <li>The Company does <strong>NOT</strong> initiate the transmission of files;</li>
+          <li>The Company does <strong>NOT</strong> select the receiver of any uploaded data;</li>
+          <li>The Company does <strong>NOT</strong> select, modify, inspect, or preview the information contained in the transmission;</li>
+          <li>The Company exercises <strong>ZERO</strong> editorial control, zero prior censorship, and zero automated machine learning or AI analysis over the contents of any user vault;</li>
+          <li>The Company shall <strong>NOT be held liable</strong> for any third-party information, media, video, audio, image, metadata, or link stored, hosted, or made available through the User's private encrypted vault.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="section-3" class="legal-section">
+        <h2>3. Acceptable Use Policy &amp; Prohibited Content</h2>
+        <p>
+          In mandatory compliance with <strong>Rule 3(1)(b) of the Information Technology (Intermediary Guidelines) Rules, 2021</strong>, you agree and undertake that you shall not host, display, upload, modify, publish, transmit, store, update, or share any information or media that:
+        </p>
+        <ul>
+          <li>Belongs to another person and to which you do not possess a lawful right;</li>
+          <li>Is defamatory, obscene, pornographic, pedophilic (including any material violating the <em>Protection of Children from Sexual Offences (POCSO) Act, 2012</em>), invasive of another’s privacy, bodily privacy under Section 66E of the IT Act, or racially or ethnically objectionable;</li>
+          <li>Depicts sexual acts or contains sexually explicit conduct prohibited under Sections 67, 67A, and 67B of the IT Act, 2000;</li>
+          <li>Infringes any patent, trademark, copyright, trade secret, or other proprietary intellectual property rights of any party;</li>
+          <li>Deceives or misleads the addressee about the origin of the message or knowingly communicates any misinformation;</li>
+          <li>Contains software viruses, worms, Trojan horses, rootkits, or any other computer code designed to interrupt, destroy, or limit the functionality of any computer resource;</li>
+          <li>Threatens the unity, integrity, defense, security, or sovereignty of India, friendly relations with foreign States, or public order, or causes incitement to the commission of any cognizable offense.</li>
+        </ul>
+        <div class="callout callout-danger">
+          <strong>Zero-Tolerance Termination &amp; Legal Cooperation:</strong> The Company maintains a zero-tolerance policy against CSAM, national security threats, and unauthorized spyware. The Company reserves the unilateral right to immediately freeze, purge, and report any offending account to the appropriate Indian law enforcement agencies without prior notice and without refund of any prepaid balance.
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="section-4" class="legal-section">
+        <h2>4. Absolute User Indemnification (Company Protection)</h2>
+        <div class="callout callout-shield">
+          <strong>Comprehensive Hold Harmless Agreement:</strong> You hereby agree to defend, indemnify, and hold harmless the Company, Danish Khan, its developers, operators, contractors, cloud infrastructure partners (Cloudflare, Supabase, Google Firebase, Microsoft Azure), and agents from and against ANY and ALL claims, liabilities, damages, losses, costs, expenses, legal fees, court costs, FIRs, regulatory inquiries, or statutory fines resulting from or arising out of:
+        </div>
+        <ol>
+          <li>Your breach or violation of any provision of this Agreement or any applicable Indian law (including the DPDPA 2023, IT Act 2000, and Copyright Act, 1957);</li>
+          <li>Any media, photographs, documents, or video content uploaded, stored, or synchronized within your tenant vault;</li>
+          <li>Any claim that your media infringed or violated the copyright, trademark, privacy, publicity, or intellectual property rights of a third party;</li>
+          <li>Any unauthorized access to your account resulting from your failure to safeguard your mobile device, SIM card, or Firebase authentication SMS OTP codes.</li>
+        </ol>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="section-5" class="legal-section">
+        <h2>5. Zero-Limit Unlimited Storage &amp; Lifetime Prepaid Wallet Billing</h2>
+        <p>
+          In adherence to the <strong>Consumer Protection Act, 2019</strong> and the <strong>CCPA Guidelines for Prevention and Regulation of Dark Patterns, 2023</strong>, CloudVault provides transparent, pay-as-you-go prepaid wallet metering with zero recurring traps:
+        </p>
+        
+        <div class="data-table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>FinOps Billing Component</th>
+                <th>Prescribed Rate</th>
+                <th>Frequency / Trigger</th>
+                <th>Contractual Terms</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Platform Access Fee</strong></td>
+                <td><strong>₹10.00 / month</strong></td>
+                <td>Monthly recurring</td>
+                <td>Mandatory base platform maintenance fee deducted automatically from wallet balance.</td>
+              </tr>
+              <tr>
+                <td><strong>Hot Active Vault Storage</strong></td>
+                <td><strong>₹0.50 / GB / month</strong></td>
+                <td>Daily pro-rata</td>
+                <td>Calculated daily on cumulative stored media in Cloudflare R2 Hot Vault.</td>
+              </tr>
+              <tr>
+                <td><strong>Upload Pipeline Ingestion</strong></td>
+                <td><strong>₹1.00 / GB</strong></td>
+                <td>One-time on upload</td>
+                <td>Non-destructive SHA-256 chunked ingestion fee.</td>
+              </tr>
+              <tr>
+                <td><strong>Recovery Rehydration</strong></td>
+                <td><strong>₹11.00 / GB</strong></td>
+                <td>One-time on restore</td>
+                <td>1-tap full-speed cryptographic restoration to replacement phone.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Lifetime Wallet Validity &amp; Consumer Protection Safeguards:</h3>
+        <ul>
+          <li><strong>Perpetual Balance Validity:</strong> Funds credited to your CloudVault prepaid wallet balance do not expire and remain active for the lifetime of your account.</li>
+          <li><strong>Non-Refundable Prepayments:</strong> All prepaid wallet recharges and top-ups are final and non-refundable. Funds represent digital platform service credits and cannot be cashed out, transferred to bank accounts, or redeemed for currency, except where mandated by statutory consumer protection provisions for verified billing discrepancies.</li>
+          <li><strong>Zero Recurring Card Traps / RBI e-Mandate Exempt:</strong> CloudVault does not register, mandate, or execute recurring auto-debits on bank accounts, debit cards, or credit cards. All top-ups are 100% voluntary, user-initiated prepaid transactions (UPI, PhonePe, GPay, Paytm).</li>
+          <li><strong>Unlimited Storage Quota:</strong> CloudVault does not impose artificial gigabyte ceilings (<code>storage_quota_bytes = -1</code>). Storage capacity is governed solely by the available balance in your prepaid INR wallet.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="section-6" class="legal-section">
+        <h2>6. Cellular SIM Data Saver &amp; Mobile Carrier Disclaimers</h2>
+        <p>
+          CloudVault incorporates an intelligent non-blocking Opportunistic Sync Queue with configurable <strong>Daily SIM Data Saver</strong> thresholds (50 MB, 100 MB, 200 MB, or Unlimited).
+        </p>
+        <p>
+          However, the User expressly acknowledges and agrees that:
+        </p>
+        <ul>
+          <li>The User is solely and exclusively responsible for all cellular data plan charges, mobile internet overage tariffs, roaming charges, and telecom provider bills incurred during file uploads or restores;</li>
+          <li>Network data measurement algorithms operate on client-side approximations and may slightly differ from your telecom operator's billing meters;</li>
+          <li>The Company shall not be liable for any excess data consumption, carrier throttling, or mobile plan exhaustion.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 7 -->
+      <section id="section-7" class="legal-section">
+        <h2>7. "AS IS" &amp; "AS AVAILABLE" Warranty Exclusion &amp; Secondary Backup Directive</h2>
+        <div class="callout callout-warning">
+          <strong>EXCLUSION OF ALL WARRANTIES:</strong> THE CLOUDVAULT SERVICE, INCLUDING ALL SOFTWARE, APIS, SYNC PIPELINES, RESTORE TOOLS, AND CLOUD STORAGE NODES, IS PROVIDED STRICTLY ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS, WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.
+        </div>
+        <p>
+          TO THE MAXIMUM EXTENT PERMITTED UNDER INDIAN LAW, THE COMPANY SPECIFICALLY DISCLAIMS ALL WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, AND NON-INFRINGEMENT.
+        </p>
+        <p>Specifically, the Company does NOT warrant that:</p>
+        <ul>
+          <li>The service will meet your specific business or personal backup requirements;</li>
+          <li>The service will be uninterrupted, timely, 100% bug-free, or entirely error-free;</li>
+          <li>The service will withstand sudden aggressive battery optimization termination by OEM Android distributions (e.g., MIUI, OneUI, ColorOS, FunTouch OS);</li>
+          <li>Media files will be immune to bit rot, hardware decay on your physical phone, or local file system corruption prior to upload.</li>
+        </ul>
+        <p>
+          <strong>Secondary Backup Directive:</strong> CloudVault is designed and provided as a secondary remote cloud synchronization repository. The User is strongly advised to maintain primary local backups of irreplaceable personal or business media.
+        </p>
+      </section>
+
+      <!-- SECTION 8 -->
+      <section id="section-8" class="legal-section">
+        <h2>8. MAXIMUM LIMITATION OF LIABILITY (Strict ₹500 Cap)</h2>
+        <div class="callout callout-shield">
+          <strong>AGGREGATE LIABILITY CEILING:</strong> TO THE MAXIMUM EXTENT PERMITTED BY THE LAWS OF THE REPUBLIC OF INDIA, IN NO EVENT SHALL THE TOTAL AGGREGATE LIABILITY OF THE COMPANY, DANISH KHAN, ITS DEVELOPERS, AFFILIATES, OR LICENSORS FOR ANY AND ALL CLAIMS ARISING OUT OF OR RELATING TO THIS AGREEMENT, THE USE OF OR INABILITY TO USE CLOUDVAULT, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, STATUTORY DUTY, OR OTHERWISE, EXCEED:
+          <p style="font-size: 1.15rem; font-weight: 800; color: var(--primary-dark); margin: 10px 0;">
+            THE LESSER OF: (A) ₹500 INR (FIVE HUNDRED INDIAN RUPEES), OR (B) THE ACTUAL FEES PAID BY THE USER TO CLOUDVAULT IN THE THIRTY (30) DAYS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO LIABILITY.
+          </p>
+        </div>
+        <p>
+          <strong>COMPLETE EXCLUSION OF CONSEQUENTIAL DAMAGES:</strong> UNDER NO CIRCUMSTANCES SHALL THE COMPANY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES WHATSOEVER, INCLUDING BUT NOT LIMITED TO:
+        </p>
+        <ul>
+          <li>Loss of priceless family photographs, videos, memories, or sentimental assets;</li>
+          <li>Loss of business profits, revenue, data, commercial goodwill, or prospective economic advantage;</li>
+          <li>Emotional distress, mental anguish, or personal suffering;</li>
+          <li>Damage to or loss of smartphones, flash storage, SD cards, or device operating system crashes.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 9 -->
+      <section id="section-9" class="legal-section">
+        <h2>9. Hack, Zero-Day Vulnerability &amp; Cyber Breach Safe Harbor</h2>
+        <div class="callout callout-shield">
+          <strong>Cybersecurity Force Majeure:</strong> In consideration of the Company implementing standard industry security safeguards under Section 43A of the Information Technology Act, 2000 (TLS 1.3 encryption, SHA-256 bit verification, scoped credential tokens), the User expressly agrees that the Company shall <strong>NOT be liable</strong> for any unauthorized exfiltration, compromise, encryption, decryption, ransom, loss, or leakage of data caused by:
+        </div>
+        <ul>
+          <li>Zero-day vulnerabilities unknown to the cybersecurity community at the time of the incident;</li>
+          <li>Malicious cyberattacks, APT state-sponsored hackers, SQL injections, or distributed denial-of-service (DDoS) campaigns;</li>
+          <li>Breaches originating within third-party multi-cloud infrastructure partners (Cloudflare, Supabase, Google, Microsoft, AWS);</li>
+          <li>Phishing, malware, keyloggers, or unauthorized physical access to the User’s mobile device.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 10 -->
+      <section id="section-10" class="legal-section">
+        <h2>10. Account Inactivity, Wallet Exhaustion &amp; Data Purge</h2>
+        <p>
+          To prevent server storage abandonment and orphan resource consumption:
+        </p>
+        <ol>
+          <li><strong>Grace Period (Day 1 to 30 of Zero Balance):</strong> If your prepaid wallet balance drops to zero or negative, sync operations are suspended. Your existing files remain safe for thirty (30) calendar days to permit wallet recharge.</li>
+          <li><strong>Vault Archival (Day 31 to 60):</strong> Files are moved to offline archival status. Restoration requires wallet settlement.</li>
+          <li><strong>Permanent Purge (After 60 Days):</strong> If an account remains in a zero/negative balance state for <strong>sixty (60) consecutive days</strong>, the Company reserves the absolute right to irreversibly purge all stored media and metadata from Cloudflare R2 and Supabase tables, with <strong>ZERO liability</strong> to the User.</li>
+        </ol>
+      </section>
+
+      <!-- SECTION 11 -->
+      <section id="section-11" class="legal-section">
+        <h2>11. Mandatory Binding Individual Sole Arbitration &amp; Exclusive Jurisdiction</h2>
+        <p>
+          This Agreement shall be governed by, construed, and enforced in accordance with the substantive <strong>laws of the Republic of India</strong>, without regard to its conflict of law principles.
+        </p>
+        
+        <h3>Dispute Resolution Procedure:</h3>
+        <ul>
+          <li><strong>Mandatory 30-Day Amicable Negotiation:</strong> Before initiating any formal legal proceeding, the User agrees to dispatch a formal written Notice of Dispute to <code>grievance@cloudvault.app</code> and engage in good-faith negotiations for a minimum of thirty (30) calendar days.</li>
+          <li><strong>Binding Sole Arbitration:</strong> If the dispute is not resolved amicably, it shall be finally resolved by binding individual arbitration administered under the <strong>Indian Arbitration and Conciliation Act, 1996</strong> (as amended). The arbitral tribunal shall consist of a <strong>Sole Arbitrator appointed solely by the Company</strong>.</li>
+          <li><strong>Seat &amp; Venue of Arbitration:</strong> The seat and legal venue of arbitration shall be <strong>Indore, Madhya Pradesh, India</strong>. All proceedings shall be conducted in the English language.</li>
+          <li><strong>ABSOLUTE CLASS ACTION WAIVER:</strong> THE USER EXPRESSLY WAIVES ANY RIGHT TO COMMENCE, JOIN, OR PARTICIPATE AS A PLAINTIFF OR CLASS MEMBER IN ANY CLASS ACTION, COLLECTIVE ACTION, REPRESENTATIVE PROCEEDING, OR PUBLIC INTEREST LITIGATION AGAINST THE COMPANY.</li>
+          <li><strong>Exclusive Court Jurisdiction:</strong> Subject to the arbitration clause, the competent civil courts located in <strong>Indore, Madhya Pradesh, India</strong> shall possess exclusive territorial and subject-matter jurisdiction.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 12 -->
+      <section id="section-12" class="legal-section">
+        <h2>12. Unilateral Amendments &amp; Severability</h2>
+        <p>
+          The Company reserves the right, at its sole discretion, to modify, update, or revise this Agreement, our pricing formulas, or storage rates at any time. Any material modifications will be posted to this URL and notified via the in-app notification drawer at least fifteen (15) days prior to taking effect. Your continued use of CloudVault after the effective date constitutes your binding acceptance of the revised terms.
+        </p>
+        <p>
+          If any provision of this Agreement is held to be invalid, void, or unenforceable by an arbitral tribunal or court of competent jurisdiction, such provision shall be severed, and the remaining provisions shall continue in full force and effect.
+        </p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div style="max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+      <div>
+        <strong>CloudVault Media Backup SaaS</strong> &copy; 2026. All Rights Reserved. Operated by Danish Khan.
+      </div>
+      <div>
+        <a href="privacy.html" style="color: var(--text-muted); text-decoration: none; margin-right: 14px;">Privacy Policy</a>
+        <a href="terms.html" style="color: var(--text-muted); text-decoration: none; margin-right: 14px;">Terms &amp; Conditions</a>
+        <a href="legal.html" style="color: var(--text-muted); text-decoration: none;">Legal Hub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
